@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1059907562458",
+    "project_id": "apexcelmove",
+    "storage_bucket": "apexcelmove.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1059907562458:android:7fbd9a42baad4b1f026ee3",
+        "android_client_info": {
+          "package_name": "com.example.apexcel_move"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_kWUH43SzkIgLdwf3UEhsKMAhI58wIoc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
